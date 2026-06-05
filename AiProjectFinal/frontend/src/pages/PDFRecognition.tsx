@@ -1,7 +1,7 @@
 import React, { useState, useRef } from 'react';
 import html2canvas from 'html2canvas';
 import { jsPDF } from 'jspdf';
-import { FileText, ArrowRight, CheckCircle, AlertCircle } from 'lucide-react';
+import { SomeOther } from 'lucide-react';
 
 const PDFRecognition: React.FC = () => {
     const [selectedFile, setSelectedFile] = useState<File | null>(null);
